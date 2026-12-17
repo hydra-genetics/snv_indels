@@ -1,5 +1,13 @@
 # Changelog
 
+## [3.1.1](https://github.com/hydra-genetics/snv_indels/compare/v3.1.0...v3.1.1) (2026-12-17)
+
+
+### Bug Fixes
+
+* pass tumor type to gatk_mutect2_tn ([007cb64](https://github.com/hydra-genetics/snv_indels/commit/007cb64e3b144bb512b4eaa6b43d7a0f02e52641))
+* pass tumor type to gatk_mutect2_tn ([121d278](https://github.com/hydra-genetics/snv_indels/commit/121d278136c6eb76a0f4a5a472daeb8f2cb19982))
+
 ## [3.1.0](https://github.com/hydra-genetics/snv_indels/compare/v3.0.0...v3.1.0) (2026-11-27)
 
 
